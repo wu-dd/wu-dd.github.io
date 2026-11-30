@@ -38,7 +38,7 @@ main:
     authors: "<u>Dong-Dong Wu</u>, Zhaoyi Li, Xiang Li, Zhiqiang Shen"
     conference_short: "ECCV 2026"
     conference: "The 19th European Conference on Computer Vision (ECCV), 2026"
-    pdf: "https://openreview.net/forum?id=swEVq3Ycr3"
+    pdf: "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4093.pdf"
     selected: true
     code: "https://github.com/wu-dd/UMiP"
     notes: "Also accepted in The 5th DataCV Workshop and Challenge with CVPR2026"
