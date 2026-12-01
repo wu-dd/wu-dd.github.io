@@ -1,5 +1,13 @@
 main:
 
+  - title: "Naming places makes AI models fabricate disaster damage"
+    authors: "Hongruixuan Chen, Pengyu Dai, Haolin Wang, Li Mi, Yafei Ou, Olivier Dietrich, Jian Song, <u>Dong-Dong Wu</u>, Yuzeng Chen, Xuanchao Fu, Junjue Wang, Hao Li, Junshi Xia, Takashi Ishida, Valentin Hofmann, Jocelyn Chanussot, Zhe Zhu, Masashi Sugiyama, Konrad Schindler, Naoto Yokoya"
+    conference_short: "arXiv 2026"
+    conference: "arXiv preprint, 2026"
+    pdf: "https://arxiv.org/pdf/2611.38014"
+    # code:
+    # image:
+
   - title: "Rethinking Learning from Label Proportions via Moment Matching"
     authors: "Tianhao Ma, Wei Wang, Yivan Zhang, <u>Dong-Dong Wu</u>, Takashi Ishida, Gang Niu, Masashi Sugiyama"
     conference_short: "NeurIPS 2026"
