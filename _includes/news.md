@@ -3,6 +3,10 @@
 <div class="news-scroll" aria-label="News archive">
   <ul class="news-list">
     <li class="news-item">
+      <span class="news-date">Dec. 2026</span>
+      <span class="news-text">One paper accepted at <strong>ICLR 2027</strong>.</span>
+    </li>
+    <li class="news-item">
       <span class="news-date">Nov. 2026</span>
       <span class="news-text">Received the <strong>Google PhD Fellowship</strong>.</span>
     </li>
