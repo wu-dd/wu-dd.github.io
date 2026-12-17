@@ -1,5 +1,14 @@
 main:
 
+  - title: "DeDD: Decontaminating Dataset Distillation under Label Noise"
+    authors: "<u>Dong-Dong Wu</u>*, Wei Wang*, Zhiqiang Shen, Masashi Sugiyama"
+    conference_short: "ICLR 2027"
+    conference: "Proceedings of the 15th International Conference on Learning Representations (ICLR), 2027"
+    # pdf:
+    selected: true
+    # code:
+    # image:
+
   - title: "Naming places makes AI models fabricate disaster damage"
     authors: "Hongruixuan Chen, Pengyu Dai, Haolin Wang, Li Mi, Yafei Ou, Olivier Dietrich, Jian Song, <u>Dong-Dong Wu</u>, Yuzeng Chen, Xuanchao Fu, Junjue Wang, Hao Li, Junshi Xia, Takashi Ishida, Valentin Hofmann, Jocelyn Chanussot, Zhe Zhu, Masashi Sugiyama, Konrad Schindler, Naoto Yokoya"
     conference_short: "arXiv 2026"
