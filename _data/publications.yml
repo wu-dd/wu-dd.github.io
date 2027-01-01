@@ -142,7 +142,6 @@ main:
     conference: "arXiv preprint, 2024"
     pdf: "https://arxiv.org/pdf/2308.16718.pdf"
     code: "https://github.com/wu-dd/URRL"
-    selected: true
     # research: Weakly Supervised Learning
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
