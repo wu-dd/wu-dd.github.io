@@ -4,9 +4,9 @@ main:
     authors: "<u>Dong-Dong Wu</u>*, Wei Wang*, Zhiqiang Shen, Masashi Sugiyama"
     conference_short: "ICLR"
     conference: "International Conference on Learning Representations (ICLR), 2027."
-    # pdf:
+    pdf: "https://wu-dd.github.io/"
     selected: true
-    # code:
+    code: "https://wu-dd.github.io/"
     image: "/assets/img/pubs/dedd.svg"
     image_alt: "Wrong labels drag each class mean toward the other classes; DeDD recovers the clean mean in closed form and distills a few synthetic samples to match it."
 
