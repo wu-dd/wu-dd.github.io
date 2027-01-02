@@ -23,8 +23,8 @@ main:
     authors: "Tianhao Ma, Wei Wang, Yivan Zhang, <u>Dong-Dong Wu</u>, Takashi Ishida, Gang Niu, Masashi Sugiyama"
     conference_short: "NeurIPS"
     conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
-    # pdf:
-    code: "https://wu-dd.github.io/"
+    pdf: "https://arxiv.org/pdf/2610.21262"
+    code: "https://github.com/TianhaoMa5/LLP-MM"
     image: "/assets/img/pubs/llpmm.svg"
     image_alt: "From the label proportions of a bag to a label for every instance, by matching moments of several orders."
 
@@ -33,7 +33,7 @@ main:
     conference_short: "NeurIPS"
     conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
     # pdf:
-    code: "https://wu-dd.github.io/"
+    code: "https://github.com/lx913/IntriMark"
     image: "/assets/img/pubs/intrimark.svg"
     image_alt: "A mark placed in the training latents is learned by the denoising network itself and reappears in what it generates."
 
