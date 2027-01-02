@@ -47,7 +47,7 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .pub-text { flex: 1; min-width: 0; }
 
-.publications ol.bibliography li .title { color: #39c; font-size: 0.96rem; font-weight: bolder; line-height: 1.28; text-wrap: balance; }
+.publications ol.bibliography li .title { color: #39c; font-size: 0.96rem; font-weight: bolder; line-height: 1.28; }
 
 .publications ol.bibliography li .author, .publications ol.bibliography li .periodical { font-size: 0.9rem; line-height: 1.35; }
 
