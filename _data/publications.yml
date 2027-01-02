@@ -32,7 +32,7 @@ main:
     authors: "Xiang Li, <u>Dong-Dong Wu</u>, Masashi Sugiyama, Lannan Luo, Qiang Zeng"
     conference_short: "NeurIPS"
     conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
-    # pdf:
+    pdf: "https://openreview.net/pdf?id=v26DCJujUa"
     code: "https://github.com/lx913/IntriMark"
     image: "/assets/img/pubs/intrimark.svg"
     image_alt: "A mark placed in the training latents is learned by the denoising network itself and reappears in what it generates."
