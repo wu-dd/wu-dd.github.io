@@ -37,7 +37,7 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 .publications ol.bibliography li { margin-bottom: 1.6rem; }
 
 /* Each entry: picture with the venue badge on the left, text on the right */
-.publications ol.bibliography li .pub-row { align-items: center; display: flex; gap: 18px; }
+.publications ol.bibliography li .pub-row { align-items: center; display: flex; gap: 16px; }
 
 .publications ol.bibliography li .pub-thumb { flex: 0 0 180px; position: relative; }
 
@@ -47,9 +47,9 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .pub-text { flex: 1; min-width: 0; }
 
-.publications ol.bibliography li .title { color: #39c; font-weight: bolder; line-height: 1.28; text-wrap: balance; }
+.publications ol.bibliography li .title { color: #39c; font-size: 0.96rem; font-weight: bolder; line-height: 1.28; text-wrap: balance; }
 
-.publications ol.bibliography li .author, .publications ol.bibliography li .periodical, .publications ol.bibliography li .notes { font-size: 0.9rem; line-height: 1.35; }
+.publications ol.bibliography li .author, .publications ol.bibliography li .periodical { font-size: 0.9rem; line-height: 1.35; }
 
 .publications ol.bibliography li .author u { white-space: nowrap; }
 
@@ -59,13 +59,13 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .author > em { border-bottom: 1px solid; font-style: normal; }
 
-.publications ol.bibliography li .links { align-items: baseline; display: flex; flex-wrap: wrap; gap: 0 0.5rem; line-height: 1.35; margin-top: 0.15rem; }
+.publications ol.bibliography li .links { align-items: baseline; display: flex; flex-wrap: wrap; gap: 0 0.2rem; line-height: 1.35; margin-top: 0.15rem; }
 
-.publications ol.bibliography li .links .notes { flex: 1; min-width: 0; }
+.publications ol.bibliography li .links .notes { flex: 1; font-size: 0.86rem; min-width: 0; }
 
 .publications ol.bibliography li .links .bibtex-content { flex-basis: 100%; }
 
-.publications ol.bibliography li .links a.btn { color: #000000; border: 1px solid #000000; padding-left: 0.5rem; padding-right: 0.5rem; padding-top: 0.1rem; padding-bottom: 0.1rem; }
+.publications ol.bibliography li .links a.btn { color: #000000; border: 1px solid #000000; padding-left: 0.42rem; padding-right: 0.42rem; padding-top: 0.06rem; padding-bottom: 0.06rem; }
 
 .publications ol.bibliography li .links a.btn:hover { color: var(--global-theme-color); border-color: var(--global-theme-color); }
 

@@ -44,14 +44,14 @@ main:
     pdf: "https://openreview.net/forum?id=pXj6jc9jEr"
     selected: true
     code: "https://wu-dd.github.io/"
-    notes: "Also accepted in ICLR 2026 Workshop on Deep Generative Model in Machine Learning"
+    notes: "Also at ICLR 2026 Workshop on Deep Generative Model in Machine Learning"
     image: "/assets/img/pubs/delta.svg"
     image_alt: "Wrong, ambiguous or missing labels go in; the diffusion model infers the labels it learns from, and clean class-conditional samples come out."
 
   - title: "DenMark: Robust Semantic Watermarking for Diffusion Language Models"
     authors: "Tianhao Ma, Weihao Xuan, <u>Dong-Dong Wu</u>, Farshid Nooshi, Takashi Ishida, Gang Niu, Naoto Yokoya, Masashi Sugiyama"
     conference_short: "NeurIPS Workshop"
-    conference: "NeurIPS Workshop on Diffusion Language Models: Foundations, Efficiency, and Reasoning, 2026."
+    conference: "NeurIPS Workshop on Diffusion Language Models, 2026."
     pdf: "https://arxiv.org/pdf/2609.14257"
     code: "https://github.com/TianhaoMa5/DenMark"
     image: "/assets/img/pubs/denmark.svg"
@@ -64,7 +64,7 @@ main:
     pdf: "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4093.pdf"
     selected: true
     code: "https://github.com/wu-dd/UMiP"
-    notes: "Also accepted in The 5th DataCV Workshop and Challenge with CVPR2026"
+    notes: "Also at the 5th DataCV Workshop and Challenge, CVPR 2026"
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
     image: "/assets/img/pubs/umip.svg"
@@ -79,7 +79,7 @@ main:
     pdf: "https://dl.acm.org/doi/10.1145/3767308.3837685"
     code: "https://wu-dd.github.io/"
     selected: true
-    notes: "Rank 1 Solution for AVI Challenge 2026 (ACM MM 2026) – Track 2: Cognitive Ability Assessment"
+    notes: "Rank 1 Solution for AVI Challenge 2026 – Track 2: Cognitive Ability Assessment"
     image: "/assets/img/pubs/avi.svg"
     image_alt: "Six recorded interview answers, some of them noisy, become six tokens that are fused with metadata to predict one of three cognitive ability levels."
 
@@ -119,7 +119,7 @@ main:
     # research: AI safety
     # page: "https://vila-lab.github.io/M-Attack-Website/"
     # bibtex: "@misc{xxx}"
-    notes: "Also accepted in ICML 2025 Workshop on Reliable and Responsible Foundation Models"
+    notes: "Also at ICML 2025 Workshop on Reliable and Responsible Foundation Models"
     image: "/assets/img/pubs/mattack.svg"
     image_alt: "Random crops of an image are matched to a target image, so that a black-box model describes the target instead."
 

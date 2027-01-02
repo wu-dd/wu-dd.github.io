@@ -273,7 +273,7 @@ a:hover small {
 }
 
 .wrapper {
-  width: 960px;
+  width: 1020px;
   margin: 0 auto;
 }
 
@@ -394,7 +394,7 @@ header ul a strong {
 }
 
 section {
-  width: 650px;
+  width: 710px;
   float: right;
   padding-top: 4em;
   padding-bottom: 50px;
@@ -420,7 +420,7 @@ footer {
   text-align: center;
 }
 
-@media print, screen and (max-width: 960px) {
+@media print, screen and (max-width: 1020px) {
   .pub-row {
     display: flex;
     align-items: center;
@@ -474,7 +474,7 @@ footer {
   }
 }
 
-@media print, screen and (max-width: 960px) {
+@media print, screen and (max-width: 1020px) {
   body {
     word-wrap: break-word;
     padding: 15px;
@@ -548,6 +548,7 @@ footer {
 .research-list li {
   line-height: 1.5;
   margin: 0 0 6px;
+  text-wrap: pretty;
 }
 
 .biblink {
