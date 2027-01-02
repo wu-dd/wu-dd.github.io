@@ -2,95 +2,104 @@ main:
 
   - title: "DeDD: Decontaminating Dataset Distillation under Label Noise"
     authors: "<u>Dong-Dong Wu</u>*, Wei Wang*, Zhiqiang Shen, Masashi Sugiyama"
-    conference_short: "ICLR 2027"
-    conference: "Proceedings of the 15th International Conference on Learning Representations (ICLR), 2027"
+    conference_short: "ICLR"
+    conference: "International Conference on Learning Representations (ICLR), 2027."
     # pdf:
     selected: true
     # code:
-    # image:
+    image: "/assets/img/pubs/dedd.svg"
+    image_alt: "Wrong labels drag each class mean toward the other classes; DeDD recovers the clean mean in closed form and distills a few synthetic samples to match it."
 
   - title: "Naming places makes AI models fabricate disaster damage"
     authors: "Hongruixuan Chen, Pengyu Dai, Haolin Wang, Li Mi, Yafei Ou, Olivier Dietrich, Jian Song, <u>Dong-Dong Wu</u>, Yuzeng Chen, Xuanchao Fu, Junjue Wang, Hao Li, Junshi Xia, Takashi Ishida, Valentin Hofmann, Jocelyn Chanussot, Zhe Zhu, Masashi Sugiyama, Konrad Schindler, Naoto Yokoya"
-    conference_short: "arXiv 2026"
-    conference: "arXiv preprint, 2026"
+    conference_short: "arXiv"
+    conference: "arXiv preprint, 2026."
     pdf: "https://arxiv.org/pdf/2611.38014"
     # code:
-    # image:
+    image: "/assets/img/pubs/naming.svg"
+    image_alt: "Same satellite image, same question: naming a place linked to a past disaster makes AI models more likely to report damage that is not there."
 
   - title: "Rethinking Learning from Label Proportions via Moment Matching"
     authors: "Tianhao Ma, Wei Wang, Yivan Zhang, <u>Dong-Dong Wu</u>, Takashi Ishida, Gang Niu, Masashi Sugiyama"
-    conference_short: "NeurIPS 2026"
-    conference: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026"
+    conference_short: "NeurIPS"
+    conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
     # pdf:
     code: "https://wu-dd.github.io/"
-    # image:
+    image: "/assets/img/pubs/llpmm.svg"
+    image_alt: "From the label proportions of a bag to a label for every instance, by matching moments of several orders."
 
   - title: "Watermarking as a Learned Intrinsic Property of Diffusion Models"
     authors: "Xiang Li, <u>Dong-Dong Wu</u>, Masashi Sugiyama, Lannan Luo, Qiang Zeng"
-    conference_short: "NeurIPS 2026"
-    conference: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026"
+    conference_short: "NeurIPS"
+    conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
     # pdf:
     code: "https://wu-dd.github.io/"
-    # image:
+    image: "/assets/img/pubs/intrimark.svg"
+    image_alt: "A mark placed in the training latents is learned by the denoising network itself and reappears in what it generates."
 
   - title: "DELTA: Robustly Training Label-Conditional Diffusion Models with Weak Annotations"
     authors: "<u>Dong-Dong Wu</u>, Jiacheng Cui, Wei Wang, Zhiqiang Shen, Masashi Sugiyama"
-    conference_short: "NeurIPS 2026"
-    conference: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026"
+    conference_short: "NeurIPS"
+    conference: "Advances in Neural Information Processing Systems (NeurIPS), 2026."
     pdf: "https://openreview.net/forum?id=pXj6jc9jEr"
     selected: true
     code: "https://wu-dd.github.io/"
     notes: "Also accepted in ICLR 2026 Workshop on Deep Generative Model in Machine Learning"
-    # image:
+    image: "/assets/img/pubs/delta.svg"
+    image_alt: "Wrong, ambiguous or missing labels go in; the diffusion model infers the labels it learns from, and clean class-conditional samples come out."
 
   - title: "DenMark: Robust Semantic Watermarking for Diffusion Language Models"
     authors: "Tianhao Ma, Weihao Xuan, <u>Dong-Dong Wu</u>, Farshid Nooshi, Takashi Ishida, Gang Niu, Naoto Yokoya, Masashi Sugiyama"
-    conference_short: "NeurIPS 2026"
-    conference: "NeurIPS 2026 Workshop on Diffusion Language Models: Foundations, Efficiency, and Reasoning"
+    conference_short: "NeurIPS Workshop"
+    conference: "NeurIPS Workshop on Diffusion Language Models: Foundations, Efficiency, and Reasoning, 2026."
     pdf: "https://arxiv.org/pdf/2609.14257"
     code: "https://github.com/TianhaoMa5/DenMark"
-    # image:
+    image: "/assets/img/pubs/denmark.svg"
+    image_alt: "Each candidate choice is completed by temporary rollouts and scored; only the best choice is kept, so the text carries a hidden signal."
 
   - title: "Making Partial-Label Datasets Easier: A Simple Yet Highly Effective Data Augmentation for Deep Partial-Label Learning"
     authors: "<u>Dong-Dong Wu</u>, Zhaoyi Li, Xiang Li, Zhiqiang Shen"
-    conference_short: "ECCV 2026"
-    conference: "The 19th European Conference on Computer Vision (ECCV), 2026"
+    conference_short: "ECCV"
+    conference: "European Conference on Computer Vision (ECCV), 2026."
     pdf: "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4093.pdf"
     selected: true
     code: "https://github.com/wu-dd/UMiP"
     notes: "Also accepted in The 5th DataCV Workshop and Challenge with CVPR2026"
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
-    # image: "./assets/img/rscc_teaser.png"
+    image: "/assets/img/pubs/umip.svg"
+    image_alt: "An image is lightly mixed with another one, and the confidence that leaks out of its own candidate set is pulled back in."
     # research: Weakly Supervised Learning
     # notes: Submitted
 
   - title: "Question-Level Multimodal Fusion for Cognitive Ability Assessment in Asynchronous Video Interviews"
     authors: "Zhiqiang Kou*, Jingcheng Duan*, <u>Dong-Dong Wu</u>*, Hanlin Gu, Jing Guo, Yijie Lin, Di Jiang, Yuheng Jia"
-    conference_short: "ACM MM 2026"
-    conference: "Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 2026"
+    conference_short: "ACM MM"
+    conference: "ACM International Conference on Multimedia (ACM MM), 2026."
     pdf: "https://dl.acm.org/doi/10.1145/3767308.3837685"
     code: "https://wu-dd.github.io/"
     selected: true
     notes: "Rank 1 Solution for AVI Challenge 2026 (ACM MM 2026) – Track 2: Cognitive Ability Assessment"
-    # image:
+    image: "/assets/img/pubs/avi.svg"
+    image_alt: "Six recorded interview answers, some of them noisy, become six tokens that are fused with metadata to predict one of three cognitive ability levels."
 
   - title: "Positive–Unlabeled Reinforcement Learning Distillation for On-Premise Small Models"
     authors: Zhiqiang Kou, Junyang Chen, Xin-Qiang Cai, Xiaobo Xia, Ming-Kun Xie, <u>Dong-Dong Wu</u>, Biao Liu, Yuheng Jia, Xin Geng, Masashi Sugiyama, Tat-Seng Chua
-    conference_short: "ICML 2026"
-    conference: "Proceedings of the 43rd International Conference on Machine Learning (ICML), 2026"
+    conference_short: "ICML"
+    conference: "International Conference on Machine Learning (ICML), 2026."
     pdf: "https://openreview.net/pdf?id=WyQlim30lN"
     code: "https://wu-dd.github.io/"
     # research: Weakly Supervised Learning
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
     # notes: Submitted
-    # image:
+    image: "/assets/img/pubs/purld.svg"
+    image_alt: "For each prompt, a black-box teacher gives one anchor answer; the small model grades its own unlabeled answers against it and learns from the grades."
 
   - title: "Accessible, Realistic, and Fair Evaluation of Positive-Unlabeled Learning Algorithms"
     authors: "Wei Wang*, <u>Dong-Dong Wu</u>*, Ming Li, Jingxiong Zhang, Gang Niu, Masashi Sugiyama"
-    conference_short: "ICLR 2026"
-    conference: "Proceedings of the 14th International Conference on Learning Representations (ICLR), 2026"
+    conference_short: "ICLR"
+    conference: "International Conference on Learning Representations (ICLR), 2026."
     pdf: "https://openreview.net/pdf?id=5R11h5o44C"
     code: "https://github.com/wu-dd/PUBench"
     selected: true
@@ -98,110 +107,120 @@ main:
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
     # notes: Submitted
-    # image:
+    image: "/assets/img/pubs/pubench.svg"
+    image_alt: "Labeled positives leave a gap in the unlabeled data; putting them back makes the comparison of algorithms fair."
 
   - title: "A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1"
     authors: "Zhaoyi Li, Xiaohan Zhao, <u>Dong-Dong Wu</u>, Jiacheng Cui, Zhiqiang Shen"
-    conference_short: "NeurIPS 2025"
-    conference: "The 39th Annual Conference on Neural Information Processing Systems (NeurIPS), 2025"
+    conference_short: "NeurIPS"
+    conference: "Advances in Neural Information Processing Systems (NeurIPS), 2025."
     pdf: "https://openreview.net/forum?id=9xXjWwAoUF"
     code: "https://github.com/VILA-Lab/M-Attack"
     # research: AI safety
     # page: "https://vila-lab.github.io/M-Attack-Website/"
     # bibtex: "@misc{xxx}"
     notes: "Also accepted in ICML 2025 Workshop on Reliable and Responsible Foundation Models"
-    # image:
+    image: "/assets/img/pubs/mattack.svg"
+    image_alt: "Random crops of an image are matched to a target image, so that a black-box model describes the target instead."
 
   - title: "PLENCH: Realistic Evaluation of Deep Partial-Label Learning Algorithms"
     authors: "Wei Wang, <u>Dong-Dong Wu</u>, Jindong Wang, Gang Niu, Min-Ling Zhang, Masashi Sugiyama"
-    conference_short: "ICLR 2025"
-    conference: "Proceedings of the 13th International Conference on Learning Representations (ICLR), 2025"
+    conference_short: "ICLR"
+    conference: "International Conference on Learning Representations (ICLR), 2025."
     pdf: "https://arxiv.org/pdf/2502.10184"
     code: "https://github.com/wwangwitsel/PLENCH"
     # research: Weakly Supervised Learning
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
     notes: Spotlight
-    # image:
+    image: "/assets/img/pubs/plench.svg"
+    image_alt: "Annotators give candidate label sets; models are selected by checking predictions against those sets, and no algorithm leads everywhere."
 
   - title: "Efficient Model Stealing Defense with Noise Transition Matrix"
     authors: "<u>Dong-Dong Wu</u>, Chilin Fu, Weichang Wu, Wenwen Xia, Xiaolu Zhang, Jun Zhou, Min-Ling Zhang"
-    conference_short: "CVPR 2024"
-    conference: "Proceedings of the 35th IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024"
+    conference_short: "CVPR"
+    conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024."
     pdf: "https://ieeexplore.ieee.org/document/10658035"
     code: "https://github.com/wu-dd/EMMA"
     selected: true
     # research: AI safety
     # page: "https://palm.seu.edu.cn/zhangml/files/Appendix_CVPR'24.pdf"
     # bibtex: "@misc{xxx}"
-    # image:
+    image: "/assets/img/pubs/emma.svg"
+    image_alt: "A noise transition matrix is optimized to keep the top answer while distorting the rest, so a stolen copy in effect learns from noisy labels."
 
   - title: "Robust Representation Learning for Unreliable Partial Label Learning"
     authors: "Yu Shi*, <u>Dong-Dong Wu</u>*, Xin Geng, Min-Ling Zhang"
-    conference_short: "arXiv 2024"
-    conference: "arXiv preprint, 2024"
+    conference_short: "arXiv"
+    conference: "arXiv preprint, 2024."
     pdf: "https://arxiv.org/pdf/2308.16718.pdf"
     code: "https://github.com/wu-dd/URRL"
     # research: Weakly Supervised Learning
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
-    # image:
+    image: "/assets/img/pubs/urrl.svg"
+    image_alt: "The true label is missing from the candidate set; similar images and the model's own prediction together bring it back in."
 
   - title: "Distilling Reliable Knowledge for Instance-dependent Partial Label Learning"
     authors: "<u>Dong-Dong Wu</u>*, Deng-Bao Wang*, Min-Ling Zhang"
-    conference_short: "AAAI 2024"
-    conference: "Proceedings of the 38th AAAI Conference on Artificial Intelligence (AAAI), 2024"
+    conference_short: "AAAI"
+    conference: "AAAI Conference on Artificial Intelligence (AAAI), 2024."
     pdf: "https://ojs.aaai.org/index.php/AAAI/article/view/29519"
     code: "https://github.com/wu-dd/DIRK"
     selected: true
     # research: Weakly Supervised Learning
     # page: "https://palm.seu.edu.cn/zhangml/files/Appendix_AAAI'24d.pdf"
     # bibtex: "@misc{xxx}"
-    # image:
+    image: "/assets/img/pubs/dirk.svg"
+    image_alt: "A ruled-out label outranks a candidate label; rescaling the two groups restores the order without erasing either."
 
   - title: "Revisiting consistency regularization for deep partial label learning"
     authors: "<u>Dong-Dong Wu</u>*, Deng-Bao Wang*, Min-Ling Zhang"
-    conference_short: "ICML 2022"
-    conference: "Proceedings of the 39th International Conference on Machine Learning (ICML), 2022"
+    conference_short: "ICML"
+    conference: "International Conference on Machine Learning (ICML), 2022."
     pdf: "https://proceedings.mlr.press/v162/wu22l.html"
     code: "https://github.com/wu-dd/PLCR"
     selected: true
     # research: Weakly Supervised Learning
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
-    # image:
+    image: "/assets/img/pubs/plcr.svg"
+    image_alt: "Augmented views of one image agree on a single label distribution over its candidate labels."
 
   - title: "A new classification method based on the negation of a basic probability assignment in the evidence theory"
     authors: "<u>Dongdong Wu</u>, Zijing Liu, Yongchuan Tang"
-    conference_short: "EAAI 2020"
-    conference: "Engineering Applications of Artificial Intelligence (EAAI), 2020, 96: 103985"
+    conference_short: "EAAI"
+    conference: "Engineering Applications of Artificial Intelligence (EAAI), 2020."
     pdf: "https://www.sciencedirect.com/science/article/abs/pii/S0952197620302864"
     # research: Uncertainty
     code: "https://wu-dd.github.io/"
     # page: "https://wu-dd.github.io/"
     # bibtex: "@misc{xxx}"
-    # image:
+    image: "/assets/img/pubs/eaai.svg"
+    image_alt: "An ambiguous sample is classified by taking the negation of each body of evidence, measuring its uncertainty, and fusing the evidence."
 
   - title: "A new approach for generation of generalized basic probability assignment in the evidence theory"
     authors: "Yongchuan Tang, <u>Dongdong Wu</u>, Zijing Liu"
-    conference_short: "PAA 2021"
-    conference: "Pattern Analysis and Applications (PAA), 2021, 24(3): 1007-1023"
+    conference_short: "PAA"
+    conference: "Pattern Analysis and Applications (PAA), 2021."
     pdf: "https://link.springer.com/content/pdf/10.1007/s10044-021-00966-0.pdf"
     # research: Uncertainty
     code: "https://wu-dd.github.io/"
     # page:
     # bibtex:
     notes: "ESI Highly Cited Paper (Top 1%)"
-    # image:
+    image: "/assets/img/pubs/paa.svg"
+    image_alt: "A reading cuts through triangular class models; the uncovered part is kept as belief in an unknown class."
 
   - title: "An improved failure mode and effects analysis method based on uncertainty measure in the evidence theory"
     authors: "<u>Dongdong Wu</u>, Yongchuan Tang"
-    conference_short: "QRE 2020"
-    conference: "Quality and Reliability Engineering International (QRE), 2020; 36(5): 1786–1807"
+    conference_short: "QRE"
+    conference: "Quality and Reliability Engineering International (QRE), 2020."
     pdf: "https://onlinelibrary.wiley.com/doi/epdf/10.1002/qre.2660"
     # research: Uncertainty
     code: "https://wu-dd.github.io/"
     # page:
     # bibtex:
     notes: 'ESI Highly Cited Paper (Top 1%), <span class="paper-asset"><a href="assets/files/Top Cited Article 2020-2021.pdf">Certificate</a></span>'
-    # image:
+    image: "/assets/img/pubs/qre.svg"
+    image_alt: "Vaguer expert assessments count less when they are fused, and the ranking of failure modes is designed to avoid ties."

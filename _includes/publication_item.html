@@ -3,19 +3,17 @@
 <li{% if include.extra_class %} class="{{ include.extra_class }}"{% endif %}>
 <div class="pub-row">
   {%- if link.image -%}
-  <div class="col-sm-3 abbr" style="position:relative; padding-right:15px; padding-left:15px;">
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width:100%; height:auto;">
+  <div class="pub-thumb">
+    <img src="{{ link.image | relative_url }}" class="teaser" width="180" height="104" loading="lazy" alt="{{ link.image_alt | escape }}" title="{{ link.image_alt | escape }}">
     {%- if link.conference_short -%}
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {%- endif -%}
   </div>
-  <div class="col-sm-9" style="position:relative; padding-right:15px; padding-left:20px;">
-  {%- else -%}
-  <div class="col-sm-12" style="position:relative; padding-right:15px; padding-left:0px;">
   {%- endif -%}
-    <div class="title"><a href="{{ link.pdf }}" target="_blank" style="text-decoration:none;">{{ link.title }}</a></div>
+  <div class="pub-text">
+    <div class="title">{% if link.pdf %}<a href="{{ link.pdf }}" target="_blank">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
     <div class="author">{{ link.authors }}</div>
-    <div class="periodical"><em>{{ link.conference }}</em></div>
+    <div class="periodical"><em>{{ link.conference | replace: "), ", "),&nbsp;" }}</em></div>
     <div class="links">
       {% if link.research %}
       <span class="research-badge" style="display:inline-block; font-size:11px; color:#828282; border:1px solid #828282; background:#ffffff; padding:0.0rem 0.1rem; cursor:default; text-decoration:none;">{{ link.research }}</span>
@@ -33,7 +31,7 @@
       </div>
       {% endif %}
       {% if link.notes %}
-      <span class="notes" style="margin-left:0.4rem;"><strong><i style="color:#e74d3c">{{ link.notes }}</i></strong></span>
+      <span class="notes"><strong><i style="color:#e74d3c">{{ link.notes }}</i></strong></span>
       {% endif %}
       {% if link.others %}
       {{ link.others }}
