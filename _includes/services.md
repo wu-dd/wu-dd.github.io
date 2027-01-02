@@ -1,11 +1,6 @@
 ## Services
 
 <div style="margin:0 0 5px;">
-  <h4 style="display:inline; margin:0 10px 0 0;">Program Committee Member:</h4>
-  <autocolor>2026(AAAI, PAKDD, AAAI-AIBSD), 2025(IJCAI, ADMA, ECAI)</autocolor>
-</div>
-
-<div style="margin:0 0 5px;">
   <h4 style="display:inline; margin:0 10px 0 0;">Journal Reviewer:</h4>
   <autocolor>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), IEEE Transactions on Knowledge and Data Engineering (TKDE), Frontiers of Computer Science (FCS)</autocolor>
 </div>
